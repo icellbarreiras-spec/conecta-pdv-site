@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#082d5c">
+  <meta name="description" content="Conheça Conecta PDV, Conecta Pix Pro e Conecta Controle Pix. Sistemas e aplicativos para seu negócio, com contratação online configurável.">
+  <title>Conecta | Sistemas e Aplicativos</title>
+  <style>
+    :root{font-family:system-ui,-apple-system,Segoe UI,Arial,sans-serif;color:#152842;background:#f3f7fd;scroll-behavior:smooth}*{box-sizing:border-box}body{margin:0}button,input,select{font:inherit}a{color:inherit}button{cursor:pointer}button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #83c8ff;outline-offset:3px}
+    .hero{background:linear-gradient(125deg,#07264f 0%,#075ea9 65%,#0699c4 100%);color:#fff;text-align:center;padding:68px 20px 72px;position:relative;overflow:hidden}.hero:before{content:"";position:absolute;inset:auto -10% -120px auto;width:340px;height:340px;border:55px solid #ffffff10;border-radius:50%}.wrap{max-width:1140px;margin:0 auto;padding:0 20px}.brand{display:inline-flex;align-items:center;gap:10px;font-size:1.05rem;font-weight:800;letter-spacing:.02em}.mark{display:inline-grid;place-items:center;background:#fff;color:#0867ac;border-radius:12px;width:36px;height:36px;font-weight:950}.hero h1{font-size:clamp(2.1rem,5vw,3.7rem);letter-spacing:-.04em;margin:28px auto 13px;max-width:830px;line-height:1.08}.hero p{color:#e0efff;line-height:1.7;max-width:660px;margin:0 auto}.hero .subtitle{margin-top:10px;font-size:1.04rem}.trust{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin:27px auto 0}.trust span{border:1px solid #ffffff45;background:#ffffff14;border-radius:50px;padding:8px 13px;font-size:.87rem}
+    main{padding:47px 0 60px}.section-header{text-align:center;max-width:680px;margin:0 auto 27px}.section-header h2{font-size:clamp(1.65rem,3.5vw,2.2rem);margin:0 0 8px}.section-header p{color:#57708b;line-height:1.6;margin:0}.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}.card{position:relative;background:#fff;border:1px solid #dce7f5;border-radius:19px;padding:22px;box-shadow:0 12px 32px #1037670c;display:flex;flex-direction:column}.card.premium{border-color:#b5d8fa;background:linear-gradient(#f8fbff,#fff 45%)}.card h3{font-size:1.27rem;margin:14px 0 10px}.tag{align-self:flex-start;display:inline-block;font-size:.73rem;font-weight:800;border-radius:30px;padding:7px 11px;background:#e3f6ef;color:#087655}.tag.premium-tag{background:#e8eeff;color:#3554a1}.price{font-size:clamp(1.8rem,2.4vw,2.25rem);font-weight:850;color:#0861aa;letter-spacing:-.045em;margin:11px 0 0}.sub{color:#637790;font-size:.85rem}.monthly{margin:15px 0 6px;min-height:50px}.monthly b{font-size:1.08rem}.features{padding:0;list-style:none;line-height:1.5;flex:1;margin:15px 0 23px}.features li{position:relative;padding:0 0 11px 24px;font-size:.89rem;color:#435b75}.features li:before{content:'✓';position:absolute;left:0;color:#0baf85;font-weight:900}.btn{background:#086dcb;color:#fff;border:0;border-radius:11px;padding:13px 14px;font-weight:800;font-size:.97rem;width:100%;transition:background .15s,transform .15s}.btn:hover{background:#03599f}.btn:active{transform:translateY(1px)}.btn.secondary{color:#0b59a0;background:#e7f1fd}.btn.secondary:hover{background:#d5e9fc}.hint{font-size:.75rem;color:#6c8097;text-align:center;margin:11px 0 0;line-height:1.4}
+    .panel{background:#fff;border:1px solid #dce7f5;border-radius:20px;padding:28px;margin-top:33px;box-shadow:0 15px 30px #102f5508}.panel h2{margin:0 0 7px;font-size:1.5rem}.panel p{line-height:1.6}.hide{display:none!important}.checkout-head{display:flex;align-items:start;justify-content:space-between;gap:15px}.checkout-head .close{width:auto;border:1px solid #cddff0;border-radius:10px;background:#fff;color:#23516f;padding:8px 12px;font-weight:700}.resumo{background:#eaf4ff;border:1px solid #cae1fa;padding:16px;border-radius:13px;margin:20px 0}.formgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px 18px}.field label{display:block;font-size:.91rem;font-weight:700;margin-bottom:7px}.field input,.field select{width:100%;padding:12px;border:1px solid #bccfe3;border-radius:10px;background:#fff;color:#182940}.field small{display:block;color:#697f95;font-size:.78rem;margin-top:5px}.notice{margin:22px 0;padding:16px 18px;border-radius:13px;background:#fff4d9;border:1px solid #f2dfb1;color:#725012;font-size:.91rem;line-height:1.6}.notice.blue{background:#eaf4ff;border-color:#d4e5f8;color:#294d71}.consent{display:flex;align-items:start;gap:10px;margin:18px 0;font-size:.86rem;color:#53677d;line-height:1.5}.consent input{margin-top:3px}.actionrow{display:flex;gap:10px;flex-wrap:wrap}.actionrow .btn{flex:1;min-width:220px}.feedback{min-height:18px;margin:13px 0 0;color:#1f577f;font-size:.91rem}.footnote{max-width:930px;margin:25px auto 0;text-align:center;color:#647b91;line-height:1.6;font-size:.87rem}footer{border-top:1px solid #deebf7;background:white;padding:24px 16px;text-align:center;color:#5e7086;font-size:.87rem}
+    .condicoes-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:23px 0 8px}.condicao-card{background:#fff;border:1px solid #dce7f5;border-radius:16px;padding:21px 22px;box-shadow:0 9px 24px #10376708}.condicao-premium{background:#f8fbff;border-color:#bedcf9}.condicao-label{font-size:.74rem;font-weight:850;letter-spacing:.07em;color:#1365a9}.condicao-card h3{font-size:1.12rem;margin:8px 0 8px;color:#193b61}.condicao-card p{font-size:.9rem;color:#4d647d;line-height:1.65;margin:0 0 9px}.condicao-card .condicao-estado{color:#17649f;font-size:.82rem;font-weight:650;margin:12px 0 0}
+    @media(max-width:650px){.condicoes-grid{grid-template-columns:1fr}}
+    @media(max-width:980px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:600px){.grid,.formgrid{grid-template-columns:1fr}.hero{padding:48px 16px 55px}.panel{padding:19px}.checkout-head{align-items:center}.card{padding:20px}.trust span{font-size:.78rem}}
+    @media(prefers-reduced-motion:reduce){:root{scroll-behavior:auto}.btn{transition:none}}
+  
+    /* Vitrine de aplicativos adicionada sem alterar os planos e o checkout PDV */
+    .apps-area{margin-top:42px;scroll-margin-top:20px}.apps-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin:24px 0}.app-card{border:1px solid #d8e8f6;background:white;border-radius:20px;padding:26px;box-shadow:0 10px 25px #183f6112}.app-icon{display:grid;place-items:center;background:#e9f5ff;color:#0872ae;width:64px;height:64px;border-radius:17px;font-size:31px;margin-bottom:14px}.app-card h3{margin:5px 0;font-size:1.35rem}.app-card p{color:#586f88;line-height:1.5;min-height:70px}.app-price{color:#075a9e;font-size:2.1rem;font-weight:850;margin:17px 0 0}.one-time{font-size:.85rem;color:#36755e;font-weight:700;margin-bottom:17px}.app-card ul{padding-left:20px;line-height:1.8;color:#405a72;font-size:.92rem}.apps-note{font-size:.88rem;line-height:1.6;color:#5b7189}.app-request{margin-top:16px}.app-request .field input{max-width:460px}.order-preview{white-space:pre-wrap;background:#edf6fc;padding:15px;border-radius:12px;color:#193e5a;font-size:.9rem;line-height:1.7;overflow-wrap:anywhere}.app-request .actionrow{margin-top:17px}.order-msg{font-size:.85rem;color:#315b76;min-height:18px;margin-top:12px}.app-subtitle{color:#5b7590;font-size:.95rem;line-height:1.6;text-align:center}@media(max-width:680px){.apps-grid{grid-template-columns:1fr}.app-card{padding:20px}.app-card p{min-height:0}}
+</style>
+</head>
+<body>
+  <header class="hero">
+    <div class="brand"><span class="mark" aria-hidden="true">C</span> CONECTA PDV</div>
+    <h1>Sistemas e aplicativos para facilitar seu negócio</h1>
+    <p class="subtitle">Soluções Conecta para vendas, estoque, recebimentos e Pix. Conheça os sistemas e aplicativos disponíveis.</p>
+    <div class="trust"><span>✓ Sistemas e aplicativos</span><span>✓ Opções Windows e Web</span><span>✓ Aplicativos com pagamento único</span></div>
+  </header>
+  <main class="wrap">
+    <section aria-labelledby="titulo-planos">
+      <div class="section-header"><h2 id="titulo-planos">Escolha o plano ideal</h2><p>Escolha entre quatro planos. Compare os quatro planos com preços definidos. Os Premium estão disponíveis para pré-venda, com entrega futura após a conclusão do desenvolvimento. Pagamento pelo Asaas conforme disponibilidade do checkout seguro.</p></div>
+      <div class="grid" id="planos"></div>
+    </section>
+    <section class="panel hide" id="checkout" aria-labelledby="titulo-checkout">
+      <div class="checkout-head"><div><h2 id="titulo-checkout">Dados para contratação</h2><p class="sub" style="margin:0" id="checkout-instrucao">Confira o produto e preencha os dados para contratação.</p></div><button class="close" type="button" id="fechar">Fechar</button></div>
+      <div class="resumo" id="resumo"></div>
+      <form id="formulario" novalidate>
+        <div class="formgrid">
+          <div class="field"><label for="nome">Nome ou razão social</label><input id="nome" name="nome" autocomplete="name" maxlength="150" required></div>
+          <div class="field"><label for="email">E-mail</label><input id="email" name="email" type="email" autocomplete="email" maxlength="254" required></div>
+          <div class="field"><label for="documento">CPF ou CNPJ</label><input id="documento" name="documento" inputmode="numeric" autocomplete="off" maxlength="18" required><small>Use somente dados do titular autorizado.</small></div>
+          <div class="field"><label for="telefone">Celular / WhatsApp</label><input id="telefone" name="telefone" inputmode="tel" autocomplete="tel" maxlength="20" required></div>
+          <div class="field"><label for="pagamento">Forma de pagamento desejada</label><select id="pagamento"><option value="PIX">PIX</option><option value="CREDIT_CARD" disabled>Cartão — a disponibilizar</option></select></div>
+        </div>
+        <div class="notice blue" id="status-compra"><strong>Entrega dos sistemas por e-mail após confirmação e disponibilidade.</strong> Os aplicativos serão entregues manualmente pela nossa equipe após a confirmação do pagamento no Asaas, por e-mail, WhatsApp ou link para download. Não há envio automático ao pagar.</div>
+        <label class="consent"><input type="checkbox" id="consentimento" required><span id="termos-compra">Declaro que tenho autorização para usar os dados informados e compreendo que a entrega ocorre após confirmação do pagamento e disponibilidade do produto. Planos Premium em desenvolvimento são pré-venda. A contratação somente será concluída quando o checkout estiver habilitado e apresentar todas as condições aplicáveis.</span></label>
+        <div class="actionrow"><button type="submit" class="btn" id="enviar">Continuar para pagamento</button><button type="button" class="btn secondary" id="voltar">Voltar aos planos</button></div>
+        <p class="feedback" id="feedback" aria-live="polite" role="status"></p>
+      </form>
+    </section>
+
+    <section id="aplicativos" class="apps-area" aria-labelledby="apps-title">
+      <div class="section-header"><h2 id="apps-title">Aplicativos Conecta</h2><p>Aplicativos simples para o dia a dia, com <strong>pagamento único e sem mensalidade</strong>. Escolha o seu.</p></div>
+      <div class="apps-grid">
+        <article class="app-card">
+          <div class="app-icon" aria-hidden="true">▦</div>
+          <span class="tag">Pix no dia a dia</span>
+          <h3>Conecta Pix Pro</h3>
+          <p>Gere QR Code Pix e código Copia e Cola com sua chave Pix já existente, de forma rápida e prática.</p>
+          <ul><li>QR Code gerado no aparelho</li><li>Recebedores cadastrados</li><li>Pix Copia e Cola</li><li>Funciona offline para gerar o código</li></ul>
+          <div class="app-price">R$ 19,99</div><div class="one-time">Pagamento único · sem mensalidade</div>
+          <button type="button" class="btn app-buy" data-app="pix_pro">Comprar agora</button>
+        </article>
+        <article class="app-card">
+          <div class="app-icon" aria-hidden="true">▤</div>
+          <span class="tag">Cobranças e controle</span>
+          <h3>Conecta Controle Pix</h3>
+          <p>Gere cobranças Pix e controle recebimentos por Pix, dinheiro e cartão, com registros e relatórios locais.</p>
+          <ul><li>QR Code Pix e Copia e Cola</li><li>Registro de dinheiro e cartões</li><li>Histórico de cobranças</li><li>Relatórios por período</li></ul>
+          <div class="app-price">R$ 29,99</div><div class="one-time">Pagamento único · sem mensalidade</div>
+          <button type="button" class="btn app-buy" data-app="controle_pix">Comprar agora</button>
+        </article>
+      </div>
+      <p class="apps-note"><strong>Como receber seu aplicativo:</strong> pague pelo checkout Asaas e aguarde nossa conferência. Após a confirmação, enviaremos o APK ou um link para download pelo e-mail ou WhatsApp informado. <strong>Não há entrega automática.</strong></p><p class="apps-note">O aplicativo utiliza uma <strong>chave Pix existente</strong> do recebedor. Ele não cria chaves bancárias, não processa pagamentos e não confirma depósitos automaticamente. A geração de QR Code funciona sem conexão à internet; para pagar, o cliente utiliza o aplicativo do banco.</p>
+
+    </section>
+    <section class="condicoes-grid" aria-label="Condições dos planos">
+      <article class="condicao-card">
+        <span class="condicao-label">PLANOS BÁSICOS</span>
+        <h3>Pagamento imediato</h3>
+        <p>Pagamento pelo site assim que o checkout estiver habilitado. Após a confirmação do pagamento e a disponibilização do sistema, <strong>a licença será enviada por e-mail</strong> ao comprador.</p>
+        <p class="condicao-estado">Checkout sujeito à habilitação no servidor.</p>
+      </article>
+      <article class="condicao-card condicao-premium">
+        <span class="condicao-label">PLANOS PREMIUM</span>
+        <h3>Contratação em preparação</h3>
+        <p>Os valores já estão disponíveis para consulta. Os planos Premium estão em desenvolvimento, por isso <strong>o pagamento pelo site ainda não está disponível</strong>. Informações sobre a contratação podem ser solicitadas por e-mail.</p>
+        <p class="condicao-estado">Entrega da licença por e-mail após a finalização e confirmação do pagamento.</p>
+      </article>
+    </section>
+    <p class="footnote">Os preços de licença são anuais. As mensalidades indicadas, quando existentes, são adicionais e não estão incluídas na primeira cobrança da licença. Antes de cobrar por um Premium, o checkout deverá informar prazo de entrega e condições de pré-venda para aceitação expressa do comprador. Recursos fiscais dependem de desenvolvimento, homologação e requisitos legais aplicáveis.</p>
+  </main>
+  <footer><strong>Conecta</strong> — sistemas e aplicativos para seu negócio.</footer>
+  <!-- Configuração pública. NÃO coloque token Asaas, API key ou service_role neste arquivo. -->
+  <script src="checkout-config.js"></script>
+  <script>
+    'use strict';
+    // Valores oficiais exibidos; a integração financeira é configurada separadamente.
+    const PLANOS = [
+      {id:'fisico_basico',nome:'Físico Básico',anual:69.90,mensal:0,premium:false,itens:['Aplicativo para Windows','Operação local/offline','Vendas, estoque e caixa','Relatórios e controles financeiros']},
+      {id:'web_basico',nome:'Web Básico',anual:69.90,mensal:19.99,premium:false,itens:['Acesso pelo navegador','Gestão de vendas e produtos','Estoque, caixa e financeiro','Relatórios gerenciais']},
+      {id:'fisico_premium',nome:'Físico Premium',anual:99.99,mensal:59.90,premium:true,itens:['Recursos planejados do Físico Básico','Módulos adicionais em desenvolvimento','Funcionalidades fiscais planejadas','Relatórios avançados planejados']},
+      {id:'web_premium',nome:'Web Premium',anual:199.90,mensal:39.99,premium:true,itens:['Recursos planejados do Web Básico','Módulos adicionais em desenvolvimento','Integração fiscal planejada','Gestão avançada planejada']}
+    ];
+    const APLICATIVOS = [
+      {id:'pix_pro',nome:'Conecta Pix Pro',valor:19.99,premium:false,tipo:'aplicativo'},
+      {id:'controle_pix',nome:'Conecta Controle Pix',valor:29.99,premium:false,tipo:'aplicativo'}
+    ];
+    const el = id => document.getElementById(id);
+    const moeda = v => v.toLocaleString('pt-BR',{style:'currency',currency:'BRL'});
+    let selecionado = null;
+    el('planos').innerHTML = PLANOS.map(p=>`<article class="card ${p.premium?'premium':''}"><span class="tag ${p.premium?'premium-tag':''}">${p.premium?'Premium · Pré-venda':'Básico · Plano disponível'}</span><h3>${p.nome}</h3><div class="price">${moeda(p.anual)}</div><div class="sub">Licença anual</div><div class="monthly"><b>${p.mensal?'+ '+moeda(p.mensal)+'/mês':'Sem mensalidade'}</b><div class="sub">${p.mensal?'Cobrança adicional':'Valor de licença definido'}</div></div><ul class="features">${p.itens.map(t=>`<li>${t}</li>`).join('')}</ul><button type="button" class="btn ${p.premium?'secondary':''}" data-plano="${p.id}">Selecionar plano</button><p class="hint">${p.premium?'Entrega futura após conclusão do Premium':'Licença enviada por e-mail após pagamento confirmado'}</p></article>`).join('');
+    function abrirCheckout(produto){
+      selecionado=produto;
+      if(!selecionado)return;
+      const app=selecionado.tipo==='aplicativo';
+      el('titulo-checkout').textContent=app?'Comprar aplicativo':'Dados para contratação';
+      el('checkout-instrucao').textContent=app?'Informe os dados para pagar pelo Asaas. Entrega manual depois da confirmação.':'Confira o plano e preencha os dados para contratação.';
+      el('resumo').textContent=app
+        ? `${selecionado.nome} — ${moeda(selecionado.valor)}. Pagamento único, sem mensalidade. Entrega manual após confirmação no Asaas.`
+        : `${selecionado.nome}: ${moeda(selecionado.anual)} de licença anual${selecionado.mensal?' + '+moeda(selecionado.mensal)+'/mês':''}. ${selecionado.premium?'Pré-venda: entrega futura; prazo ainda não definido.':''}`;
+      el('status-compra').innerHTML=app
+        ? '<strong>Pagamento Asaas, entrega manual.</strong> Após a confirmação do pagamento, a equipe verificará o pedido no Asaas e enviará o aplicativo por e-mail, WhatsApp ou link para download. Não existe download automático.'
+        : '<strong>Entrega de licença após confirmação.</strong> Licenças dos sistemas serão enviadas por e-mail após pagamento confirmado e disponibilidade. Os planos Premium são projetos em desenvolvimento, com entrega futura.';
+      el('termos-compra').textContent=app
+        ? 'Autorizo o uso dos meus dados para processar o pedido e contatar-me sobre a entrega. Entendo que compra e entrega são etapas diferentes: o download não é liberado automaticamente e a equipe enviará o arquivo ou link após verificar o pagamento. Aceito estas condições.'
+        : 'Declaro que tenho autorização para usar os dados informados. Entendo que a licença será entregue após pagamento confirmado e disponibilidade; planos Premium são pré-venda, com entrega futura e prazo ainda não definido. Aceito estas condições.';
+      el('feedback').textContent='';
+      el('consentimento').checked=false;
+      el('checkout').classList.remove('hide');
+      el('checkout').scrollIntoView({behavior:'smooth',block:'start'});
+    }
+    el('planos').addEventListener('click',e=>{
+      const b=e.target.closest('button[data-plano]'); if(!b)return;
+      const plano=PLANOS.find(p=>p.id===b.dataset.plano);
+      if(plano)abrirCheckout(plano);
+    });
+    document.querySelectorAll('.app-buy').forEach(b=>b.addEventListener('click',()=>{
+      const app=APLICATIVOS.find(p=>p.id===b.dataset.app);
+      if(app)abrirCheckout(app);
+    }));
+    function fechar(){el('checkout').classList.add('hide');el('feedback').textContent='';el('titulo-planos').scrollIntoView({behavior:'smooth'});}
+    el('fechar').addEventListener('click',fechar);el('voltar').addEventListener('click',fechar);
+    // O index fica definitivo: habilitacao futura do checkout por configuracao externa.
+    // Nunca incluir tokens Asaas/Supabase service_role no navegador.
+    el('formulario').addEventListener('submit',async e=>{
+      e.preventDefault();
+      const info=el('feedback');
+      if(!selecionado)return;
+      if(!el('formulario').checkValidity()){el('formulario').reportValidity();return;}
+      const doc=el('documento').value.replace(/\D/g,'');
+      const tel=el('telefone').value.replace(/\D/g,'');
+      if(![11,14].includes(doc.length)){info.textContent='Informe CPF com 11 dígitos ou CNPJ com 14 dígitos.';return;}
+      if(tel.length<10||tel.length>13){info.textContent='Confira o telefone informado.';return;}
+      const cfg=window.CONECTA_CHECKOUT_CONFIG || {};
+      const checkoutUrl=cfg.endpoint;
+      const app=selecionado.tipo==='aplicativo';
+      // appsHabilitados controla aplicativos, planosHabilitados controla sistemas existentes.
+      // IMPORTANTE: o servidor também DEVE ter catálogo com IDs e preços fixos e validar tudo.
+      const idsAutorizados=app?cfg.appsHabilitados:cfg.planosHabilitados;
+      const planoHabilitado=Array.isArray(idsAutorizados)&&idsAutorizados.includes(selecionado.id);
+      if(!cfg.ativo || !planoHabilitado || typeof checkoutUrl!=='string' || !/^https:\/\//.test(checkoutUrl)) {
+        info.textContent='O checkout Asaas de '+selecionado.nome+' ainda precisa ser habilitado e validado no servidor. Nenhum pagamento foi iniciado nem dados foram enviados.';
+        return;
+      }
+      // A integracao so podera ser ligada quando o backend suportar este contrato,
+      // conferir preco/plano no servidor, reservar a cobranca, aplicar protecoes
+      // antifraude, informar as condicoes de entrega e devolver URL HTTPS confiavel.
+      const enviar=el('enviar');enviar.disabled=true;
+      info.textContent='Conectando ao pagamento seguro...';
+      try {
+        const controller=new AbortController();
+        const timeout=setTimeout(()=>controller.abort(),18000);
+        let resposta;
+        try {
+          resposta=await fetch(checkoutUrl,{
+            method:'POST',
+            headers:{'Content-Type':'application/json'},
+            signal:controller.signal,
+            body:JSON.stringify({
+              plano:selecionado.id,
+              tipo_produto:app?'aplicativo':'sistema',
+              cliente:{nome:el('nome').value.trim(),email:el('email').value.trim(),documento:doc,telefone:tel},
+              metodo:'PIX',
+              chave_idempotencia:crypto.randomUUID(),
+              aceite_pre_venda:!app && selecionado.premium,
+              entrega_manual:app,
+            })
+          });
+        }finally{clearTimeout(timeout);}
+        if(!resposta.ok)throw new Error('Pagamento indisponível no momento. Confira se já existe uma cobrança antes de tentar novamente.');
+        const data=await resposta.json();
+        const destino=data?.checkoutUrl;
+        if(typeof destino!=='string'||!/^https:\/\//.test(destino))throw new Error('O servidor ainda não disponibilizou uma página segura de pagamento.');
+        // Restrição de destino: não redirecionar o comprador para URL arbitrária enviada pelo backend.
+        const host=new URL(destino).hostname.toLowerCase();
+        const hostPermitido=host==='asaas.com'||host.endsWith('.asaas.com')||host==='asaas.com.br'||host.endsWith('.asaas.com.br');
+        if(!hostPermitido)throw new Error('Link de checkout não corresponde ao Asaas. Entre em contato com o atendimento.');
+        info.textContent='Abrindo o pagamento seguro...';
+        window.location.assign(destino);
+      }catch(err){
+        info.textContent=err instanceof Error?err.message:'Não foi possível iniciar o pagamento.';
+      }finally{enviar.disabled=false;}
+    });
+  </script>
+
+
+</body>
+</html>
